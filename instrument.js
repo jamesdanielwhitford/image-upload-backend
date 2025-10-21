@@ -1,7 +1,7 @@
 import * as Sentry from "@sentry/node";
 
 Sentry.init({
-  dsn: "https://cc139b093f9635a577923cf16cd92655@o4506183415103488.ingest.us.sentry.io/4510199480909824",
+  dsn: "https://0fa86498499dc70cc50a322fefc0ab74@o1176753.ingest.us.sentry.io/4510222579007488",
   // Add Tracing by setting tracesSampleRate
   // We recommend adjusting this value in production
   tracesSampleRate: 1.0,
